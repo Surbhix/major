@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "735530334851",
+    "project_id": "connect-a9863",
+    "storage_bucket": "connect-a9863.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735530334851:android:1a914fcdb84963a38af9b6",
+        "android_client_info": {
+          "package_name": "com.example.nexus"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "735530334851-5ckr9e33dsf5pu25fiedihuucg588mrr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7x86wYnWXEaYeRok3oaPs8aqqAkmNp_M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "735530334851-5ckr9e33dsf5pu25fiedihuucg588mrr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
